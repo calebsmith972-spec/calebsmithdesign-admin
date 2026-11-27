@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 343.47 137.91">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #c25222;
+      }
+
+      .cls-2 {
+        fill: #d89072;
+      }
+
+      .cls-3 {
+        fill: #ce754e;
+      }
+    </style>
+  </defs>
+  <polygon class="cls-1" points="132.64 2.11 0 137.91 265.28 137.91 132.64 2.11"/>
+  <polygon class="cls-1" points="210.83 2.11 78.19 137.91 343.47 137.91 210.83 2.11"/>
+  <polygon class="cls-2" points="225.76 17.4 284.95 137.91 343.47 137.91 225.76 17.4"/>
+  <polygon class="cls-3" points="147.57 17.4 206.76 137.91 265.28 137.91 147.57 17.4"/>
+</svg>

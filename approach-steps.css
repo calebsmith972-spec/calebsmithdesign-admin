@@ -1,0 +1,241 @@
+/* ==========================================================================
+   Caleb Smith Design — Sticky Stacking Approach Cards
+   Matches page.css & styles_2.css Warm Editorial Palette
+   ========================================================================== */
+
+:root {
+    --csd-orange: #C25222;
+    --csd-orange-hover: #A33F15;
+    --csd-ink: #1F1916;
+    --csd-ink-body: #524740;
+    --csd-ink-muted: #76695F;
+    --csd-creme: #FAF6F0;
+    --csd-linen: #F5EDE2;
+    --csd-surface: #FFFDFB;
+    --csd-border: #E5DBD0;
+    --csd-font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --csd-container: 1220px;
+}
+
+.csd-steps-section,
+.csd-steps-section * {
+    box-sizing: border-box;
+}
+
+/* Note: No overflow: hidden here so position: sticky works cleanly */
+.csd-steps-section {
+    position: relative;
+    width: 100%;
+    padding: clamp(3.75rem, 6.5vw, 5.75rem) 0 clamp(4.5rem, 8vw, 7rem);
+    font-family: var(--csd-font-sans);
+    background-color: var(--csd-surface);
+    border-bottom: 1px solid var(--csd-border);
+}
+
+.csd-steps-container {
+    width: 100%;
+    max-width: var(--csd-container);
+    margin: 0 auto;
+    padding: 0 clamp(1.25rem, 4vw, 3rem);
+}
+
+/* Centered Card Stack Stage */
+.csd-steps-stack {
+    position: relative;
+    max-width: 820px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 2.75rem;
+    perspective: 1400px;
+}
+
+/* Individual Step Card */
+.csd-step-card {
+    position: relative;
+    border-radius: 24px;
+    padding: clamp(1.85rem, 3.8vw, 2.85rem);
+    border: 2px solid var(--csd-border);
+    box-shadow:
+        0 18px 40px rgba(31, 25, 22, 0.07),
+        0 4px 12px rgba(194, 82, 34, 0.05);
+    transform-origin: center top;
+    will-change: transform;
+    overflow: hidden;
+}
+
+/* Subtle Warm Dimming Overlay Controlled by GSAP ScrollTrigger */
+.csd-step-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background-color: rgba(31, 25, 22, var(--stack-dim, 0));
+    pointer-events: none;
+}
+
+/* Distinct Warm Editorial Tones per Layered Card */
+.csd-step-card--1 {
+    background-color: #FFFFFF;
+    z-index: 1;
+}
+
+.csd-step-card--2 {
+    background-color: var(--csd-creme);
+    z-index: 2;
+}
+
+.csd-step-card--3 {
+    background-color: var(--csd-linen);
+    border-color: #DFCBB8;
+    z-index: 3;
+}
+
+.csd-step-card--4 {
+    background: linear-gradient(155deg, #FDF1E7 0%, #F9E2D0 100%);
+    border-color: #ECC8AF;
+    z-index: 4;
+}
+
+/* Card Header Bar: Step Badge + Counter */
+.csd-step-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+}
+
+.csd-step-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.35rem 0.9rem;
+    border-radius: 9999px;
+    background-color: rgba(194, 82, 34, 0.12);
+    color: var(--csd-orange);
+    font-size: 0.76rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.csd-step-count {
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: var(--csd-ink-muted);
+}
+
+/* Step Typography */
+.csd-step-title {
+    margin: 0 0 1.1rem;
+    font-size: clamp(1.45rem, 2.5vw, 1.95rem);
+    font-weight: 800;
+    line-height: 1.18;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+    color: var(--csd-ink);
+}
+
+.csd-step-body {
+    margin: 0 0 1.15rem;
+    max-width: 62ch;
+    font-size: clamp(1.02rem, 1.18vw, 1.08rem);
+    font-weight: 400;
+    line-height: 1.78;
+    color: var(--csd-ink-body);
+}
+
+.csd-step-body:last-child {
+    margin-bottom: 0;
+}
+
+/* Final Card CTA */
+.csd-step-actions {
+    margin-top: 1.85rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(194, 82, 34, 0.22);
+}
+
+.csd-step-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.65rem;
+    padding: 1rem 2.15rem;
+    border-radius: 9999px;
+    border: 1.5px solid var(--csd-orange);
+    background-color: var(--csd-orange);
+    color: #FFFFFF;
+    font-family: var(--csd-font-sans);
+    font-size: 0.84rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    text-decoration: none;
+    box-shadow: 0 10px 24px rgba(194, 82, 34, 0.22);
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.15s ease,
+        box-shadow 0.2s ease;
+}
+
+.csd-step-btn-arrow {
+    width: 18px;
+    height: 18px;
+    fill: currentColor;
+    transition: transform 0.22s ease;
+}
+
+.csd-step-btn:hover {
+    background-color: var(--csd-orange-hover);
+    border-color: var(--csd-orange-hover);
+    transform: translateY(-1px);
+    box-shadow: 0 14px 28px rgba(194, 82, 34, 0.28);
+}
+
+.csd-step-btn:hover .csd-step-btn-arrow {
+    transform: translateX(4px);
+}
+
+.csd-step-btn:focus-visible {
+    outline: 2px solid var(--csd-orange);
+    outline-offset: 3px;
+}
+
+/* ==========================================================================
+   Desktop Sticky Cascade (Enabled when GSAP initializes)
+   ========================================================================== */
+@media (min-width: 821px) {
+    .csd-steps-stack.is-gsap-ready {
+        gap: 4.5rem;
+        padding-bottom: 2.5rem;
+    }
+
+    .csd-steps-stack.is-gsap-ready .csd-step-card {
+        position: sticky;
+        top: calc(108px + var(--step-index, 0) * 18px);
+    }
+}
+
+/* ==========================================================================
+   Mobile & Reduced Motion: Calm Static Vertical Stack
+   ========================================================================== */
+@media (max-width: 820px) {
+    .csd-steps-stack {
+        gap: 1.5rem;
+    }
+
+    .csd-step-card {
+        position: static;
+        border-radius: 20px;
+        padding: 1.75rem 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .csd-step-btn {
+        width: 100%;
+    }
+}

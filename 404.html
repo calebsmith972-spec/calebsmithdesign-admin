@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>Page Not Found | Caleb Smith Design</title>
+    <meta name="description" content="Looks like this page wandered off the trail. Head back to Caleb Smith Design.">
+
+    <link rel="icon" href="images/CS-Logo-white.png" type="image/png">
+    <link rel="apple-touch-icon" href="images/CS-Logo-white.png">
+
+    <!-- Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Base & Reusable Block Stylesheets -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="nav.css">
+    <link rel="stylesheet" href="page.css">
+    <link rel="stylesheet" href="footer.css">
+
+    <!-- 404 Card Styles (Aligned with contact.css & page.css) -->
+    <style>
+        .csd-404-hero {
+            min-height: calc(100vh - 80px);
+            display: flex;
+            align-items: center;
+            padding: clamp(3.5rem, 7vw, 5.5rem) 0;
+        }
+
+        .csd-404-card {
+            max-width: 660px;
+            margin: 0 auto;
+            padding: clamp(2rem, 4.5vw, 3.25rem);
+            border-radius: 24px;
+            text-align: center;
+            background: linear-gradient(155deg, #FDF1E7 0%, #F9E2D0 100%);
+            border: 2px solid #ECC8AF;
+            box-shadow: 0 20px 46px rgba(194, 82, 34, 0.09);
+        }
+
+        .csd-404-icon {
+            width: 58px;
+            height: 58px;
+            margin: 0 auto 1.4rem;
+            border-radius: 9999px;
+            background-color: var(--csd-orange, #C25222);
+            color: #FFFFFF;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 10px 22px rgba(194, 82, 34, 0.24);
+        }
+
+        .csd-404-icon svg {
+            width: 28px;
+            height: 28px;
+            fill: none;
+            stroke: currentColor;
+            stroke-width: 2.25;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        .csd-404-card .csd-page-eyebrow {
+            justify-content: center;
+        }
+
+        .csd-404-title {
+            margin: 0 0 1.15rem;
+            font-size: clamp(1.85rem, 3.6vw, 2.65rem);
+            font-weight: 800;
+            line-height: 1.12;
+            letter-spacing: -0.025em;
+            text-transform: uppercase;
+            color: var(--csd-ink, #1F1916);
+        }
+
+        .csd-404-text {
+            margin: 0 auto 1.15rem;
+            max-width: 52ch;
+            font-size: clamp(1.02rem, 1.2vw, 1.1rem);
+            font-weight: 400;
+            line-height: 1.75;
+            color: var(--csd-ink-body, #524740);
+        }
+
+        .csd-404-actions {
+            margin-top: 2rem;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem 1.5rem;
+        }
+
+        .csd-404-btn-icon {
+            width: 17px;
+            height: 17px;
+            margin-right: 0.5rem;
+            fill: currentColor;
+            transition: transform 0.2s ease;
+        }
+
+        .csd-page-btn:hover .csd-404-btn-icon {
+            transform: translateX(-3px);
+        }
+
+        .csd-404-links {
+            margin: 2rem auto 0;
+            padding-top: 1.45rem;
+            border-top: 1px solid rgba(194, 82, 34, 0.2);
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 0.65rem 1.35rem;
+            font-size: 0.92rem;
+        }
+
+        .csd-404-links-label {
+            width: 100%;
+            font-size: 0.76rem;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: #6B5D54;
+            margin-bottom: 0.15rem;
+        }
+
+        .csd-404-link {
+            font-weight: 600;
+            color: var(--csd-orange, #C25222);
+            text-decoration: underline;
+            text-underline-offset: 3px;
+            text-decoration-thickness: 1.5px;
+            transition: color 0.2s ease;
+        }
+
+        .csd-404-link:hover {
+            color: var(--csd-orange-hover, #A33F15);
+        }
+
+        .csd-404-link:focus-visible {
+            outline: 2px solid var(--csd-orange, #C25222);
+            outline-offset: 3px;
+            border-radius: 4px;
+        }
+
+        @media (max-width: 540px) {
+            .csd-404-card {
+                padding: 1.75rem 1.35rem;
+                border-radius: 20px;
+            }
+
+            .csd-404-actions .csd-page-btn {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body style="margin: 0; background-color: #FAF6F0;">
+
+    <!-- Reusable Nav Block (Injected via nav.js) -->
+    <div id="csd-nav-placeholder"></div>
+
+    <main id="main-content">
+        <section class="csd-page-hero csd-404-hero" aria-labelledby="csd-404-heading">
+            <div class="csd-page-hero-dots" aria-hidden="true"></div>
+            <div class="csd-page-hero-orb" aria-hidden="true"></div>
+
+            <div class="csd-page-container">
+                <div class="csd-404-card">
+                    <div class="csd-404-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24">
+                            <circle cx="12" cy="12" r="9"></circle>
+                            <polygon points="15.5 8.5 13.8 13.8 8.5 15.5 10.2 10.2 15.5 8.5"></polygon>
+                        </svg>
+                    </div>
+
+                    <p class="csd-page-eyebrow">404 &bull; PAGE NOT FOUND</p>
+
+                    <h1 id="csd-404-heading" class="csd-404-title">
+                        LOOKS LIKE THIS PAGE WANDERED OFF THE TRAIL.
+                    </h1>
+
+                    <p class="csd-404-text">
+                        No worries at all. You may have followed an outdated link, or there might be a small typo in the web address. Either way, you haven't broken anything.
+                    </p>
+
+                    <div class="csd-404-actions">
+                        <a href="index.html" class="csd-page-btn">
+                            <svg class="csd-404-btn-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7.82843 10.9999H20V12.9999H7.82843L13.1924 18.3638L11.7782 19.778L4 11.9999L11.7782 4.22168L13.1924 5.63589L7.82843 10.9999Z"></path>
+                            </svg>
+                            <span>BACK TO HOME</span>
+                        </a>
+                    </div>
+
+                    <nav class="csd-404-links" aria-label="Helpful Pages">
+                        <span class="csd-404-links-label">Or jump straight to</span>
+                        <a href="service.html" class="csd-404-link">Services</a>
+                        <a href="approach.html" class="csd-404-link">The Approach</a>
+                        <a href="about.html" class="csd-404-link">About</a>
+                        <a href="index.html#contact" class="csd-404-link">Reach Out</a>
+                    </nav>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Reusable Footer Block (Injected via footer.js) -->
+    <div id="csd-footer-placeholder"></div>
+
+    <!-- Reusable Block Scripts -->
+    <script src="nav.js"></script>
+    <script src="footer.js"></script>
+</body>
+</html>

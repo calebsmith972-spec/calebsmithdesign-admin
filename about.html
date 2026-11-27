@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Caleb Smith Design</title>
+    <meta name="description" content="Ten years into digital design, Caleb Smith helps big-hearted professionals build calm, trustworthy websites in plain English.">
+
+    <link rel="icon" href="images/CS-Logo-white.png" type="image/png">
+    <link rel="apple-touch-icon" href="images/CS-Logo-white.png">
+
+    <!-- Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Base & Reusable Block Stylesheets -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="nav.css">
+    <link rel="stylesheet" href="page.css">
+    <link rel="stylesheet" href="approach.css">
+    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="footer.css">
+
+    <!-- Page-Specific Layout Adjustments for About Page -->
+    <style>
+        /* Hero Left Copy + Right Photo (lil-caleb.webp) */
+        .csd-about-hero-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+            gap: clamp(2.25rem, 5vw, 4.5rem);
+            align-items: center;
+        }
+
+        .csd-about-hero-copy {
+            text-align: left;
+        }
+
+        .csd-about-hero-copy .csd-page-p {
+            max-width: 58ch;
+        }
+
+        .csd-about-hero-frame {
+            margin: 0;
+            background-color: var(--bg-linen, #F3ECE1);
+            border: 1.5px solid var(--border-subtle, #E4D9CB);
+            border-radius: 22px;
+            padding: clamp(0.85rem, 2vw, 1.25rem);
+            box-shadow: 0 18px 40px rgba(35, 28, 24, 0.07);
+        }
+
+        .csd-about-hero-frame img {
+            display: block;
+            width: 100%;
+            height: auto;
+            border-radius: 14px;
+            object-fit: cover;
+        }
+
+        /* Centered Mountain Icon Above Approach-Style Centered Text */
+        .csd-about-mountain-icon {
+            display: block;
+            width: 68px;
+            height: auto;
+            margin: 0 auto 1.65rem;
+        }
+
+        .csd-approach-block .csd-approach-text--lead {
+            max-width: 62ch;
+            margin: 0 auto;
+            font-size: clamp(1.06rem, 1.35vw, 1.2rem);
+            line-height: 1.82;
+            color: var(--ink-primary, #231C18);
+        }
+
+        /* Dexter Section: Left 3D Visual + Right Copy */
+        .csd-about-grid--media-left {
+            grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+        }
+
+        /* Centered Closing Section */
+        .csd-about-closing-section {
+            position: relative;
+            width: 100%;
+            padding: clamp(4.5rem, 8vw, 6.75rem) 0;
+            font-family: var(--font-sans, 'Plus Jakarta Sans', sans-serif);
+            background-color: var(--bg-creme, #FAF6F0);
+            border-bottom: 1px solid var(--border-subtle, #E4D9CB);
+        }
+
+        .csd-about-closing-box {
+            max-width: 66ch;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .csd-about-closing-text {
+            margin: 0;
+            font-size: clamp(1.08rem, 1.35vw, 1.22rem);
+            font-weight: 400;
+            line-height: 1.82;
+            color: var(--ink-primary, #231C18);
+        }
+
+        .csd-about-closing-actions {
+            margin-top: 2.15rem;
+            display: flex;
+            justify-content: center;
+        }
+
+        @media (max-width: 900px) {
+            .csd-about-hero-grid,
+            .csd-about-grid--media-left {
+                grid-template-columns: 1fr;
+                gap: 2.25rem;
+            }
+
+            .csd-about-hero-frame {
+                max-width: 440px;
+                margin: 0 auto;
+            }
+        }
+    </style>
+</head>
+<body style="margin: 0; background-color: #FAF6F0;">
+
+    <!-- Reusable Nav Block (Injected via nav.js) -->
+    <div id="csd-nav-placeholder"></div>
+
+    <main id="main-content">
+        <!-- =============================================================
+             1. HERO-STYLE INTRO: LEFT CONTENT + RIGHT PHOTO (lil-caleb.webp)
+             ============================================================= -->
+        <section class="csd-page-hero" aria-labelledby="csd-page-heading">
+            <div class="csd-page-hero-dots" aria-hidden="true"></div>
+            <div class="csd-page-hero-orb" aria-hidden="true"></div>
+
+            <div class="csd-page-container">
+                <div class="csd-about-hero-grid">
+                    <!-- Left Side: Headline & Opening Story -->
+                    <div class="csd-about-hero-copy">
+                        <p class="csd-page-eyebrow">ABOUT</p>
+
+                        <h1 id="csd-page-heading" class="csd-page-title">
+                            YOU DON'T HAVE TO BE THE LOUDEST IN THE ROOM TO BE HEARD.
+                        </h1>
+
+                        <p class="csd-page-p">
+                            Everyone has a voice and a story worth sharing, even if they aren't the ones shouting for attention. I’ve never been one to beat my chest, and I bring that same steady, grounded energy to the people I work with.
+                        </p>
+
+                        <p class="csd-page-p">
+                            I’ve seen too many big-hearted professionals get overwhelmed or taken advantage of by agencies that speak in riddles and rush the process. I know what it feels like to be intimidated by complicated tech language, and just pushed around in general. I never want my clients to feel that way.
+                        </p>
+                    </div>
+
+                    <!-- Right Side: Photo -->
+                    <figure class="csd-about-hero-frame">
+                        <img
+                            src="images/lil-caleb.webp"
+                            alt="Young Caleb smiling"
+                            width="520"
+                            height="580"
+                            loading="eager"
+                        >
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- =============================================================
+             2. CENTERED TEXT BLOCK WITH MOUNTAIN.SVG ABOVE (Uses approach.css)
+             ============================================================= -->
+        <section class="csd-approach-block" aria-label="Roots and Problem-Solving Mindset" data-block="csd-approach">
+            <div class="csd-approach-mountains" aria-hidden="true">
+                <svg class="csd-mountain-layer" data-mountain-layer="" viewBox="0 0 1440 320" preserveAspectRatio="none">
+                    <defs>
+                        <linearGradient id="csdMountainSingleGrad" x1="25%" y1="0%" x2="85%" y2="100%">
+                            <stop offset="0%" stop-color="#C25222" stop-opacity="0.28"></stop>
+                            <stop offset="55%" stop-color="#E07A48" stop-opacity="0.16"></stop>
+                            <stop offset="100%" stop-color="#FAF6F0" stop-opacity="0.03"></stop>
+                        </linearGradient>
+                    </defs>
+                    <path fill="url(#csdMountainSingleGrad)" d="M0,320 L0,308 L520,296 L720,232 L875,264 L1075,105 L1215,192 L1350,45 L1440,120 L1440,320 Z"></path>
+                </svg>
+            </div>
+
+            <div class="csd-approach-container">
+                <div class="csd-approach-content">
+                    <img
+                        src="images/mountain.svg"
+                        alt=""
+                        class="csd-about-mountain-icon"
+                        width="68"
+                        height="36"
+                        aria-hidden="true"
+                    >
+
+                    <p class="csd-approach-text csd-approach-text--lead">
+                        Thanks to my parents, family, and friends, I grew up with my dad’s problem-solving mind and my mom’s nurturing, empathetic heart. I took that problem-solving mindset and applied it to websites, emails, digital media, and emerging tech. I genuinely love spending hours researching and untangling tricky details so someone else gets to smile and breathe a sigh of relief.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- =============================================================
+             3. DEXTER SECTION: LEFT 3D PORTRAIT + RIGHT CONTENT (Uses about.css)
+             ============================================================= -->
+        <section class="csd-about-block" aria-label="What Drives Me and Life Outside Work" data-block="csd-about">
+            <div class="csd-about-container">
+                <div class="csd-about-grid csd-about-grid--media-left">
+                    <!-- Left Side: 3D Layered Visual (dexter.webp) -->
+                    <div class="csd-about-visual" style="--rx: 0deg; --ry: 0deg; --orb-x: 0px; --orb-y: 0px; --plate-x: 0px; --plate-y: 0px; --glare-x: 50.0%; --glare-y: 50.0%; --glare-opacity: 0;">
+                        <div class="csd-about-orb" aria-hidden="true"></div>
+
+                        <div class="csd-about-media-wrap" data-about-media="">
+                            <img
+                                src="images/dexter.webp"
+                                alt="Dexter the gecko"
+                                class="csd-about-img"
+                                width="390"
+                                height="440"
+                                loading="lazy"
+                            >
+                        </div>
+                    </div>
+
+                    <!-- Right Side: Story Copy -->
+                    <div class="csd-about-copy">
+                        <p class="csd-about-text">
+                            What drives me is seeing pure excitement on people's faces when their vision comes to life. I love helping people who help people, because growing your business or practice helps others personally, too.
+                        </p>
+
+                        <p class="csd-about-text">
+                            When I’m not working, you can find me outdoors, making art or crafts, watching movies, making weird computer noises that turn into music, buying too many Legos, hanging out with loved ones, or failing to convince my gecko, Dexter, that I run the house.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =============================================================
+             4. CENTERED CLOSING STATEMENT
+             ============================================================= -->
+        <section class="csd-about-closing-section" aria-label="Closing Philosophy">
+            <div class="csd-page-container">
+                <div class="csd-about-closing-box">
+                    <p class="csd-about-closing-text">
+                        My goal is simple: to do right by people and leave a gentle, lasting impact on those who came before me, those in my life now, and those I haven't met yet. Here's to new chapters, meaningful opportunities, and peace of mind.
+                    </p>
+
+                    <div class="csd-about-closing-actions">
+                        <a href="#contact" class="csd-page-btn">REACH OUT WHENEVER YOU'RE READY</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =============================================================
+             5. CONTACT SECTION (Uses contact.css)
+             ============================================================= -->
+        <section id="contact" class="csd-contact-block" aria-labelledby="csd-contact-heading" data-block="csd-contact">
+            <div class="csd-contact-container">
+                <div class="csd-contact-grid">
+                    <div class="csd-contact-copy">
+                        <p class="csd-contact-eyebrow">REACH OUT</p>
+                        <h2 id="csd-contact-heading" class="csd-contact-title">
+                            WHENEVER YOU'RE READY
+                        </h2>
+
+                        <p class="csd-contact-subhead">
+                            No sales pitch, no pressure, and no obligation. Tell me a little about what you're hoping to build, or what's currently giving you a tech headache. I check my email way too often, so you'll likely hear back sooner than you'd expect (unless it's the weekend or I'm out on a trail).
+                        </p>
+
+                        <p class="csd-contact-privacy-note">
+                            <strong>Privacy note:</strong> To keep client confidentiality protected from the very first hello, please avoid sharing sensitive medical or personal health details in this initial message.
+                        </p>
+                    </div>
+
+                    <div class="csd-contact-card">
+                       <form
+    id="contact-form"
+    class="csd-contact-form"
+    method="POST"
+    name="contact"
+    action="thank-you.html"
+    data-netlify="true"
+    data-netlify-recaptcha="true"
+>
+                            <input type="hidden" name="form-name" value="contact">
+
+                            <div class="csd-contact-row">
+                                <div class="csd-contact-field">
+                                    <label for="contact-first-name" class="csd-contact-label">First Name</label>
+                                    <input
+                                        id="contact-first-name"
+                                        name="firstName"
+                                        type="text"
+                                        required
+                                        autocomplete="given-name"
+                                        placeholder="Jane"
+                                        class="csd-contact-input"
+                                    >
+                                </div>
+
+                                <div class="csd-contact-field">
+                                    <label for="contact-last-name" class="csd-contact-label">Last Name</label>
+                                    <input
+                                        id="contact-last-name"
+                                        name="lastName"
+                                        type="text"
+                                        required
+                                        autocomplete="family-name"
+                                        placeholder="Doe"
+                                        class="csd-contact-input"
+                                    >
+                                </div>
+                            </div>
+
+                            <div class="csd-contact-field">
+                                <label for="contact-email" class="csd-contact-label">Email</label>
+                                <input
+                                    id="contact-email"
+                                    name="email"
+                                    type="email"
+                                    required
+                                    autocomplete="email"
+                                    placeholder="jane@example.com"
+                                    class="csd-contact-input"
+                                >
+                            </div>
+
+                            <div class="csd-contact-field">
+                                <label for="contact-message" class="csd-contact-label">Message</label>
+                                <textarea
+                                    id="contact-message"
+                                    name="message"
+                                    rows="4"
+                                    required
+                                    placeholder="Tell me about your vision, your practice, or whatever's on your mind..."
+                                    class="csd-contact-input csd-contact-textarea"
+                                ></textarea>
+                            </div>
+
+                            <div class="csd-contact-recaptcha">
+                                <div data-netlify-recaptcha="true"></div>
+                            </div>
+
+                            <button type="submit" class="csd-contact-btn">
+                                <span>SEND WHEN YOU'RE READY</span>
+                                <svg viewBox="0 0 24 24" class="csd-contact-btn-arrow" aria-hidden="true">
+                                    <path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"></path>
+                                </svg>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Reusable Footer Block (Injected via footer.js) -->
+    <div id="csd-footer-placeholder"></div>
+
+    <!-- Reusable Block Scripts -->
+    <script src="nav.js"></script>
+    <script src="approach.js"></script>
+    <script src="about.js"></script>
+    <script src="footer.js"></script>
+</body>
+</html>

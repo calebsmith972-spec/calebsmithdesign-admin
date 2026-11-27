@@ -1,0 +1,103 @@
+<!-- =====================================================================
+     REUSABLE BLOCK: CONTACT SECTION (Light Cream-Orange Form + reCAPTCHA)
+     ===================================================================== -->
+<section id="contact" class="csd-contact-block" aria-labelledby="csd-contact-heading" data-block="csd-contact">
+    <div class="csd-contact-container">
+        <div class="csd-contact-grid">
+            <!-- Left Column: Editorial Intro -->
+            <div class="csd-contact-copy">
+                <p class="csd-contact-eyebrow">REACH OUT</p>
+                <h2 id="csd-contact-heading" class="csd-contact-title">
+                    WHENEVER YOU'RE READY
+                </h2>
+
+                <p class="csd-contact-subhead">
+                    No sales pitch, no pressure, and no obligation. Tell me a little about what you're hoping to build, or what's currently giving you a tech headache. I check my email way too often, so you'll likely hear back sooner than you'd expect (unless it's the weekend or I'm out on a trail).
+                </p>
+
+                <p class="csd-contact-privacy-note">
+                    <strong>Privacy note:</strong> To keep client confidentiality protected from the very first hello, please avoid sharing sensitive medical or personal health details in this initial message.
+                </p>
+            </div>
+
+            <!-- Right Column: Light Cream-Orange Form Card -->
+            <div class="csd-contact-card">
+                <form
+                    id="contact-form"
+                    class="csd-contact-form"
+                    method="POST"
+                    name="contact"
+                    data-netlify="true"
+                    data-netlify-recaptcha="true"
+                >
+                    <input type="hidden" name="form-name" value="contact">
+
+                    <div class="csd-contact-row">
+                        <div class="csd-contact-field">
+                            <label for="contact-first-name" class="csd-contact-label">First Name</label>
+                            <input
+                                id="contact-first-name"
+                                name="firstName"
+                                type="text"
+                                required
+                                autocomplete="given-name"
+                                placeholder="Jane"
+                                class="csd-contact-input"
+                            >
+                        </div>
+
+                        <div class="csd-contact-field">
+                            <label for="contact-last-name" class="csd-contact-label">Last Name</label>
+                            <input
+                                id="contact-last-name"
+                                name="lastName"
+                                type="text"
+                                required
+                                autocomplete="family-name"
+                                placeholder="Doe"
+                                class="csd-contact-input"
+                            >
+                        </div>
+                    </div>
+
+                    <div class="csd-contact-field">
+                        <label for="contact-email" class="csd-contact-label">Email</label>
+                        <input
+                            id="contact-email"
+                            name="email"
+                            type="email"
+                            required
+                            autocomplete="email"
+                            placeholder="jane@example.com"
+                            class="csd-contact-input"
+                        >
+                    </div>
+
+                    <div class="csd-contact-field">
+                        <label for="contact-message" class="csd-contact-label">Message</label>
+                        <textarea
+                            id="contact-message"
+                            name="message"
+                            rows="4"
+                            required
+                            placeholder="Tell me about your vision, your practice, or whatever's on your mind..."
+                            class="csd-contact-input csd-contact-textarea"
+                        ></textarea>
+                    </div>
+
+                    <!-- Netlify Managed reCAPTCHA 2 Widget -->
+                    <div class="csd-contact-recaptcha">
+                        <div data-netlify-recaptcha="true"></div>
+                    </div>
+
+                    <button type="submit" class="csd-contact-btn">
+                        <span>SEND WHEN YOU'RE READY</span>
+                        <svg viewBox="0 0 24 24" class="csd-contact-btn-arrow" aria-hidden="true">
+                            <path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"></path>
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
